@@ -1,0 +1,192 @@
+# ===========================
+# DATASET (HIDE FROM GIT)
+# ===========================
+# Fashion Product Images Dataset - Too large for Git
+backend/data/fashion-dataset/images/*.bmp
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.json
+backend/data/styles.csv
+
+# ===========================
+# TRAINED MODELS & ARTIFACTS
+# ===========================
+# Model files (too large for Git)
+backend/model/saved_model/*.h5
+backend/model/saved_model/*.pb
+backend/model/saved_model/*.keras
+*.ckpt
+*.pth
+*.weights
+
+# Embeddings and FAISS index (regenerate from model)
+backend/embeddings/*.npy
+backend/faiss_index/*.faiss
+backend/faiss_index/*.index
+
+# ===========================
+# PYTHON
+# ===========================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# ===========================
+# FRONTEND (Node.js)
+# ===========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+*.local
+
+# Logs
+frontend/logs
+frontend/*.log
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# ===========================
+# LOGS & TEMP FILES
+# ===========================
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+*.cache
+
+# ===========================
+# OPERATING SYSTEM
+# ===========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ===========================
+# IDEs & EDITORS
+# ===========================
+# VSCode
+.vscode/
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.*.swp
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ===========================
+# ENVIRONMENT & SECRETS
+# ===========================
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.pem
+*.key
+secrets/
+config/secrets.json
+
+# ===========================
+# TESTING & COVERAGE
+# ===========================
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+coverage/
+*.cover
+.hypothesis/
+
+# ===========================
+# DOCUMENTATION
+# ===========================
+# Sphinx documentation
+docs/_build/
+site/
+
+# ===========================
+# BACKUP FILES
+# ===========================
+*.bak
+*.backup
+*.old
+*.orig
+
+# ===========================
+# COMPRESSED FILES
+# ===========================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ===========================
+# PROJECT SPECIFIC
+# ===========================
+# Training checkpoints
+checkpoints/
+runs/
+wandb/
+
+# Experimental notebooks
+experiments/
+notebooks/
+
+# Downloaded pretrained models
+pretrained/
+downloads/
